@@ -27,7 +27,7 @@
 * **Observability needs:** what logs/ids QA needs to debug failures
 
 **Your Solution for problem 1:**
-# Video-to-Notes Platform -QA Test Strategy
+# Video-to-Notes Platform (QA Plan)
 **Author:** Somya Khandelwal
 ---
 
@@ -882,7 +882,7 @@ It emphasizes prevention of duplicate publishing, accurate scheduling, robust OA
 
 **Your Solution for problem 3:**
 
-**Project:** DOCX Template → Bulk Document Generator
+# DOCX Template → Bulk Document Generator (QA Plan)
 **Author:** Somya Khandelwal
 ---
 
@@ -910,6 +910,7 @@ The objective of this QA plan is to ensure the system works correctly, handles e
 
 ## 2.1 High-Level Flow
 
+```
 User
 ↓
 Web UI
@@ -929,7 +930,7 @@ Storage
 ZIP + Report Generator
 ↓
 Download Service
-
+```
 ---
 
 ## 2.2 Core Components & Risk Level
